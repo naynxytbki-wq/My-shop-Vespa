@@ -1,0 +1,6 @@
+{
+  "name": "Vespa Heritage",
+  "description": "An immersive luxury storefront and interactive 3D studio for Vespa Heritage, featuring classic scooter models, customizable 3D showroom, cart, and test ride booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
